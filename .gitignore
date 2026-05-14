@@ -1,0 +1,24 @@
+#####archives####
+*.zip
+*.tar.gz
+
+###Checkpoints####
+Checkpoint*/
+checkpoints/
+
+
+####dataset####
+data/
+dataset/
+images/
+
+
+####weight model ###
+*.pth
+*.pt
+*.h5
+
+
+####cache###
+__pycache__
+
